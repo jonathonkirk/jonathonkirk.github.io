@@ -1,5 +1,5 @@
 # jonathonkirk.github.io
-Various demonstrations and tools for exploring music theory, tuning and music technology: just intonation, the harmonic series, Erv Wilson's hexany and dekany, rhythm, and sound synthesis in Faust. Most were made for my students at North Central College, and all run in the browser.
+Various tools for exploring music theory, tuning, just intonation, the harmonic series, Erv Wilson's hexany and dekany, rhythm. These topics are included in the music theory and music technology classes I teach at North Central University, Naperville (formerly North Central College).
 
 ## Tuning and harmony
 - [Seven-Limit Lattice Explorer](seven-limit-explorer/): move around the 3-5-7 just intonation lattice and hear seven-limit chords
