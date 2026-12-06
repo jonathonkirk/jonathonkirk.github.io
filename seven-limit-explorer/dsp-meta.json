@@ -1,0 +1,329 @@
+{
+    "name": "Seven-Limit Lattice Explorer",
+    "filename": "seven_limit_explorer",
+    "version": "2.95.5",
+    "compile_options": "-lang wasm-i -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 2",
+    "library_list": [
+        "/usr/share/faust/stdfaust.lib",
+        "/usr/share/faust/signals.lib",
+        "/usr/share/faust/maths.lib",
+        "/usr/share/faust/platform.lib",
+        "/usr/share/faust/oscillators.lib",
+        "/usr/share/faust/basics.lib"
+    ],
+    "include_pathnames": [
+        "/faust/user/inc0",
+        "/share/faust",
+        "/share/faust",
+        "/usr/local/share/faust",
+        "/usr/share/faust",
+        "."
+    ],
+    "size": 263080,
+    "inputs": 0,
+    "outputs": 2,
+    "meta": [
+        {
+            "basics.lib/name": "Faust Basic Element Library"
+        },
+        {
+            "basics.lib/version": "1.23.10"
+        },
+        {
+            "compile_options": "-lang wasm-i -fpga-mem-th 4 -ct 1 -es 1 -mcd 16 -mdd 1024 -mdy 33 -single -ftz 2"
+        },
+        {
+            "description": "Explore 7-limit just intonation: move a voice around the 3-5-7 lattice against a drone, play 7-limit chords, and compare with 12-TET."
+        },
+        {
+            "filename": "seven_limit_explorer"
+        },
+        {
+            "maths.lib/author": "GRAME"
+        },
+        {
+            "maths.lib/copyright": "GRAME"
+        },
+        {
+            "maths.lib/license": "LicenseRef-LGPL-2.1-or-later-with-Faust-exception"
+        },
+        {
+            "maths.lib/name": "Faust Math Library"
+        },
+        {
+            "maths.lib/version": "2.9.6"
+        },
+        {
+            "name": "Seven-Limit Lattice Explorer"
+        },
+        {
+            "oscillators.lib/name": "Faust Oscillator Library"
+        },
+        {
+            "oscillators.lib/version": "1.9.6"
+        },
+        {
+            "platform.lib/name": "Generic Platform Library"
+        },
+        {
+            "platform.lib/version": "1.3.2"
+        },
+        {
+            "signals.lib/name": "Faust Routing Library"
+        },
+        {
+            "signals.lib/version": "1.8.3"
+        },
+        {
+            "version": "1.0"
+        }
+    ],
+    "ui": [
+        {
+            "type": "vgroup",
+            "label": "Seven-limit lattice explorer",
+            "items": [
+                {
+                    "type": "hgroup",
+                    "label": "Global",
+                    "meta": [
+                        {
+                            "0": ""
+                        }
+                    ],
+                    "items": [
+                        {
+                            "type": "hslider",
+                            "label": "tonic",
+                            "varname": "fHslider0",
+                            "shortname": "tonic",
+                            "address": "/Seven-limit_lattice_explorer/Global/tonic",
+                            "index": 262164,
+                            "meta": [
+                                {
+                                    "0": ""
+                                },
+                                {
+                                    "unit": "Hz"
+                                }
+                            ],
+                            "init": 220,
+                            "min": 110,
+                            "max": 440,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "checkbox",
+                            "label": "12-TET compare",
+                            "varname": "fCheckbox1",
+                            "shortname": "12_TET_compare",
+                            "address": "/Seven-limit_lattice_explorer/Global/12-TET_compare",
+                            "index": 262420,
+                            "meta": [
+                                {
+                                    "1": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "brightness",
+                            "varname": "fHslider1",
+                            "shortname": "brightness",
+                            "address": "/Seven-limit_lattice_explorer/Global/brightness",
+                            "index": 262240,
+                            "meta": [
+                                {
+                                    "2": ""
+                                }
+                            ],
+                            "init": 0.6,
+                            "min": 0,
+                            "max": 1,
+                            "step": 0.01
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "volume",
+                            "varname": "fHslider5",
+                            "shortname": "volume",
+                            "address": "/Seven-limit_lattice_explorer/Global/volume",
+                            "index": 263044,
+                            "meta": [
+                                {
+                                    "3": ""
+                                }
+                            ],
+                            "init": 0.5,
+                            "min": 0,
+                            "max": 1,
+                            "step": 0.01
+                        }
+                    ]
+                },
+                {
+                    "type": "hgroup",
+                    "label": "Lattice explorer",
+                    "meta": [
+                        {
+                            "1": ""
+                        }
+                    ],
+                    "items": [
+                        {
+                            "type": "hslider",
+                            "label": "a fifths (3)",
+                            "varname": "fHslider2",
+                            "shortname": "a_fifths_3",
+                            "address": "/Seven-limit_lattice_explorer/Lattice_explorer/a_fifths__3_",
+                            "index": 262400,
+                            "meta": [
+                                {
+                                    "0": ""
+                                }
+                            ],
+                            "init": 0,
+                            "min": -3,
+                            "max": 3,
+                            "step": 1
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "b thirds (5)",
+                            "varname": "fHslider3",
+                            "shortname": "b_thirds_5",
+                            "address": "/Seven-limit_lattice_explorer/Lattice_explorer/b_thirds__5_",
+                            "index": 262404,
+                            "meta": [
+                                {
+                                    "1": ""
+                                }
+                            ],
+                            "init": 0,
+                            "min": -2,
+                            "max": 2,
+                            "step": 1
+                        },
+                        {
+                            "type": "hslider",
+                            "label": "c sevenths (7)",
+                            "varname": "fHslider4",
+                            "shortname": "c_sevenths_7",
+                            "address": "/Seven-limit_lattice_explorer/Lattice_explorer/c_sevenths__7_",
+                            "index": 262408,
+                            "meta": [
+                                {
+                                    "2": ""
+                                }
+                            ],
+                            "init": 1,
+                            "min": -2,
+                            "max": 2,
+                            "step": 1
+                        },
+                        {
+                            "type": "checkbox",
+                            "label": "drone",
+                            "varname": "fCheckbox0",
+                            "shortname": "drone",
+                            "address": "/Seven-limit_lattice_explorer/Lattice_explorer/drone",
+                            "index": 262380,
+                            "meta": [
+                                {
+                                    "3": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "checkbox",
+                            "label": "play explorer",
+                            "varname": "fCheckbox2",
+                            "shortname": "play_explorer",
+                            "address": "/Seven-limit_lattice_explorer/Lattice_explorer/play_explorer",
+                            "index": 262568,
+                            "meta": [
+                                {
+                                    "4": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "hbargraph",
+                            "label": "cents above tonic",
+                            "varname": "fHbargraph1",
+                            "shortname": "cents_above_tonic",
+                            "address": "/Seven-limit_lattice_explorer/Lattice_explorer/cents_above_tonic",
+                            "index": 262416,
+                            "meta": [
+                                {
+                                    "5": ""
+                                }
+                            ],
+                            "min": 0,
+                            "max": 1200
+                        },
+                        {
+                            "type": "hbargraph",
+                            "label": "cents from 12-TET",
+                            "varname": "fHbargraph0",
+                            "shortname": "cents_from_12_TET",
+                            "address": "/Seven-limit_lattice_explorer/Lattice_explorer/cents_from_12-TET",
+                            "index": 262412,
+                            "meta": [
+                                {
+                                    "6": ""
+                                }
+                            ],
+                            "min": -50,
+                            "max": 50
+                        }
+                    ]
+                },
+                {
+                    "type": "hgroup",
+                    "label": "Chord gallery",
+                    "meta": [
+                        {
+                            "2": ""
+                        }
+                    ],
+                    "items": [
+                        {
+                            "type": "nentry",
+                            "label": "chord",
+                            "varname": "fEntry0",
+                            "shortname": "chord",
+                            "address": "/Seven-limit_lattice_explorer/Chord_gallery/chord",
+                            "index": 262588,
+                            "meta": [
+                                {
+                                    "0": ""
+                                },
+                                {
+                                    "style": "menu{-Major triad 4-5-6-:0;-Harmonic seventh 4-5-6-7-:1;-Subminor triad 6-7-9-:2;-Supermajor triad 14-18-21-:3;-Utonal tetrad (subharmonic 7-6-5-4)-:4;-Harmonic ninth 4-5-7-9-:5}"
+                                }
+                            ],
+                            "init": 1,
+                            "min": 0,
+                            "max": 5,
+                            "step": 1
+                        },
+                        {
+                            "type": "checkbox",
+                            "label": "play chord",
+                            "varname": "fCheckbox3",
+                            "shortname": "play_chord",
+                            "address": "/Seven-limit_lattice_explorer/Chord_gallery/play_chord",
+                            "index": 263024,
+                            "meta": [
+                                {
+                                    "1": ""
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
